@@ -39,26 +39,7 @@ A modern restaurant website featuring food menus, restaurant information and cus
 - Mobile-friendly navigation
 - Optimized web experience
 
-## 💻 Technologies
-
-- React
-- Vite
-- TypeScript
-- Tailwind CSS
-- GitHub
-- Vercel
-
-## 🛠️ Build for Production
-
-```bash
-npm install
-npm run build
-```
-
-## 🌐 Deployment
-
-Hosted on Vercel and connected to GitHub for automatic deployment when changes are pushed.
-
+ 
 ## 📞 Contact
 
 **GOPI WEBWORKS**
